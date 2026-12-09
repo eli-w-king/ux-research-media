@@ -42,7 +42,7 @@ Also: the existing tests for today's code pass unchanged, and a separate code re
 - With details open beside the table, focus never lands on a control they fully cover. A control they cover only in part stays reachable, with most of it in view.
 - The accessibility tree names the navigation, the filter group, the state radio group, the column headers with their sort state, every row, and the details region; the current page is marked current.
 - High contrast: focus stays visible on the current page and the selected filter, and hovering a control draws a dashed outline.
-- 200% zoom stacks the layout, nothing is clipped, and every Tab stop is in view. Reduced motion stops spinners.
+- 200% zoom stacks the layout, nothing is clipped, and every Tab stop is in view. When focus scrolls the table sideways, the table's scrollbar follows. Reduced motion stops spinners.
 - The design system validator passes, and the design system viewer shows the component's page with its guidance, API and live fixture.
 
 ## T3. Automations on the component, setting on
